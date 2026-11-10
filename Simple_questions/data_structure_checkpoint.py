@@ -1,0 +1,6 @@
+s = 'hello'
+print(s[1]) # prints 'e'
+print(s[::-1]) # prints 'olleh'
+print(s[:]) # prints 'hello'
+print(s[4]) # prints 'o'
+print(s[-1]) # prints 'o'
