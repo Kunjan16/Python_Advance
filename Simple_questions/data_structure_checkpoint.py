@@ -44,4 +44,11 @@ d = {'k1': [{'nest_key': ['this is deep', ['hello']]}]}
 # print(w[1]) # prints ['hello']
 # print(w[1][0]) # prints 'hello'
 print(d['k1'][0]['nest_key'][1][0]) # prints 'hello'
+d = {'k1': [1, 2, {'k2': ['this is tricky', {'tough': [1, 2, ['hello']]}]}]}
+print(d['k1'][2]['k2'][1]['tough'][2][0]) # prints 'hello'
+
+#we cannot sort a dictionary as it is unordered collection of items. However we can sort the keys of a dictionary and get the values in sorted order.
+
+list3 = [1, 2, 3, 4, 4, 5, 5]
+print(set(list3)) # prints {1, 2, 3, 4, 5} - removes duplicates and returns a set
 
