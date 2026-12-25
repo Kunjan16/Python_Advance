@@ -52,3 +52,37 @@ print(d['k1'][2]['k2'][1]['tough'][2][0]) # prints 'hello'
 list3 = [1, 2, 3, 4, 4, 5, 5]
 print(set(list3)) # prints {1, 2, 3, 4, 5} - removes duplicates and returns a set
 
+
+
+
+#for loop
+seq = [1, 2, 3, 4, 5]
+for item in seq:
+    print(item) # prints 1 2 3 4 5
+
+for num in seq:
+    print(num) # prints 1 2 3 4 5
+
+for num in seq:
+    print('hello') # prints 'hello' 5 times
+
+
+#while loop
+i = 1
+while i < 5:
+    print('i is: {}'.format(i)) # prints 'i is: 1' 'i is: 2' 'i is: 3' 'i is: 4'
+    i += 1
+
+#range function
+for x in seq:
+    print(x) # prints 1 2 3 4 5
+
+for x in range(5):
+    print(x) # prints 0 1 2 3 4
+
+list = []
+for x in(range(0, 5)):
+    list.append(x)
+print(list) # prints [0, 1, 2, 3, 4]
+
+
