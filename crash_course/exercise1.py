@@ -14,3 +14,44 @@ print(lst[3][1][2][0]) # prints hello
 
 d = {'k1': [1,2,3, {'tricky': ['oh', 'man', 'inception', {'target': [1,2,3,'hello']}]}]}
 print(d['k1'][3]['tricky'][3]['target'][3]) # prints 'hello'
+
+
+def domainGet(email):
+    return email.split('@')[1]
+
+print(domainGet('user@domain.com')) # prints 'domain.com'
+
+
+def findDog(st):
+    for word in st.split():
+        if word.lower() == 'dog':
+            return True
+    return False
+
+print(findDog('Is there a dog here?')) # prints True
+
+def findDog(st):
+    return 'dog' in st.lower().split()  
+print(findDog('Is there a dog here?')) # prints True
+
+def countDog(st):
+    count = 0
+    for word in st.lower().split():
+        if word == 'dog':
+            count += 1
+    return count
+
+print(countDog('This dog runs faster than the other dog.')) # prints 2
+
+seq = ['soup','dog','salad','cat','great']
+print(list(filter(lambda word: word[0] == 's', seq))) # prints ['soup', 'salad']
+
+def caught_speeding(speed, is_birthday):
+    if speed <= 60 or (is_birthday and speed <= 65):
+        return 'No Ticket'
+    elif speed <=80 or (is_birthday and speed <= 85):
+        return 'Small Ticket'
+    else:
+        return 'Big Ticket'
+
+print(caught_speeding(81, True)) # prints 'Small Ticket'   
