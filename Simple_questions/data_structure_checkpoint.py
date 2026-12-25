@@ -111,3 +111,45 @@ my_name('Kunjan') # prints 'Hello, Kunjan'
 def square(num):
     return num**2
 print(square(3)) # prints 9
+
+#map
+numbers = [1, 2, 3, 4, 5]
+squared_numbers = list(map(square, numbers))
+print(squared_numbers) # prints [1, 4, 9, 16, 25]
+
+def times2(var):
+    return var*2
+print(times2(numbers[0])) # prints 2
+print(list(map(times2, numbers))) # prints [2, 4, 6, 8, 10]
+
+#lambda expressions
+t = lambda var: var*2
+print(t(6)) # prints 12
+print(list(map(lambda num: num*3, numbers))) # prints [3, 6, 9, 12, 15]
+
+#filter
+filtered_numbers = list(filter(lambda num: num%2 == 0, numbers))
+print(filtered_numbers) # prints [2, 4]
+
+
+#methods
+my_string = "Hello, World!"
+print(my_string.upper()) # prints "HELLO, WORLD!"
+print(my_string.lower()) # prints "hello, world!"
+print(my_string.split(',')) # prints ['Hello', ' World!']
+
+#dictionaries
+d = {'k1': 1, 'k2': 2}  
+d['k1'] # prints 1
+d.copy() # prints {'k1': 1, 'k2': 2}    
+d.keys() # prints dict_keys(['k1', 'k2'])
+d.values() # prints dict_values([1, 2])
+d.items() # prints dict_items([('k1', 1), ('k2', 2)])
+
+#Tuple Unpacking
+my_list = [(1, 2), (3, 4), (5, 6)]
+for a, b in my_list:
+    print(a) # prints 1 3 5
+    print(b) # prints 2 4 6
+
+
