@@ -86,3 +86,28 @@ for x in(range(0, 5)):
 print(list) # prints [0, 1, 2, 3, 4]
 
 
+x = [1, 2, 3, 4]
+
+out = []
+for num in x:
+    out.append(num**2)
+print(out) # prints [1, 4, 9, 16]
+
+out = [num**2 for num in x] #list comprehension
+print(out) # prints [1, 4, 9, 16]
+
+def my_func(param1='default'):
+    """
+    This is a docstring.
+    It explains what the function does.
+    """
+    print(param1)   
+my_func('new param') # prints 'new param'
+
+def my_name(name):
+    print('Hello, ' + name)
+my_name('Kunjan') # prints 'Hello, Kunjan'
+
+def square(num):
+    return num**2
+print(square(3)) # prints 9
