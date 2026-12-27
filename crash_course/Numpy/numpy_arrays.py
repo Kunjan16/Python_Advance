@@ -50,3 +50,20 @@ print(np.random.randn(5)) # prints [-0.4123037   0.04105985  1.05712223  0.82254
 print(np.random.randint(1,100)) # prints 26
 
 print(np.random.randint(1,100,10)) # prints [ 9  3  2  6  8  5  7 10  4  1]
+
+arr = np.random.randint(1,100,25)
+print(arr.reshape(5,5)) # prints [[ 9  3  2  6  8]
+                        #          [ 5  7 10  4  1] 
+                        #         [ 9  3  2  6  8]
+                        #          [ 5  7 10  4  1]
+                        #         [ 9  3  2  6  8]]
+
+
+print(arr.max()) # prints 10
+print(arr.min()) # prints 1
+print(arr.argmax()) # prints 7
+print(arr.argmin()) # prints 9
+print(arr.shape) # prints (25,)
+print(arr.reshape(5,5).shape) # prints (5, 5)
+print(arr.dtype) # prints int32
+print(arr) # prints [ 9  3  2  6  8  5  7 10  4  1  9  3  2  6  8  5  7 10  4  1 9 3 2 6]                        
