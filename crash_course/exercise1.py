@@ -71,3 +71,10 @@ def caught_speeding(speed, is_birthday):
         return 'No Ticket'
 
 print(caught_speeding(81, True)) # prints 'Small Ticket'    
+
+
+
+# lst = [1,2,3,4,5,6,7,8,9,10]
+
+# boll_list = lst > 5 #TypeError: '>' not supported between instances of 'list' and 'int'
+# print(boll_list) # prints [False False False False False  True  True  True  True  True]
