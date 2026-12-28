@@ -45,3 +45,11 @@ print(arr + arr) # prints [ 2  4  6  8 10 12 14 16 18 20]
 print(arr - arr) # prints [0 0 0 0 0 0 0 0 0 0]
 print(arr * arr) # prints [ 1  4  9 16 25 36 49 64 81 100]
 print(arr + 100) # prints [101 102 103 104 105 106 107 108 109 110]
+print(arr ** 2) # prints [  1   4   9  16  25  36  49  64  81 100]
+print(arr - 100) # prints [-99 -98 -97 -96 -95 -94 -93 -92 -91 -90]
+print(arr / arr) # prints [1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+print(np.sqrt(arr)) # prints [1.         1.41421356 1.73205081 2.         2.23606798 2.44948974 2.64575131 2.82842712 3.         3.16227766]        
+print(np.max(arr)) # prints 10
+print(np.min(arr)) # prints 1
+print(np.mean(arr)) # prints 5.5
+print(np.std(arr)) # prints 2.8722813232690143
