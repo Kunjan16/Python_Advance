@@ -7,3 +7,18 @@ df = pd.DataFrame(randn(5, 4), index='A B C D E'.split(), columns='W X Y Z'.spli
 print(df) # prints the dataframe with random numbers
 print(df['W']) # prints the column W
 print(df[['W']]) # prints the column W as a dataframe
+print(df[['W', 'Z']]) # prints the columns W and Z
+df['new'] = df['W'] + df['Y']
+print(df)
+df.drop('new', axis=1, inplace=True) # drops the column new
+print(df)
+df.drop('E', axis=0, inplace=True) # drops the row E
+print(df)
+
+print(df.shape) # prints the shape of the dataframe
+
+print(df.loc['A']) # prints the row A
+print(df.iloc[2]) # prints the third row (index 2)
+
+print(df.loc['B', 'Y']) # prints -0.8480769834036315
+print(df.loc[['A', 'B'], ['W', 'Y']])
