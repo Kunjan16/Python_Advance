@@ -26,3 +26,6 @@ print(df.loc[['A', 'B'], ['W', 'Y']])
 print(df > 0) # returns a dataframe of boolean values where the condition is met
 booldf = df > 0
 print(df[booldf]) # prints the dataframe where the condition is met
+print(df[df['W'] > 0]) # prints the dataframe where the column W is greater than 0
+print(df[df['Z'] < 0]) # prints the dataframe where the column Z is less than 0
+print(df[df['W'] > 0][['Y', 'Z']]) # prints the dataframe where the column W is greater than 0 and only the columns Y and Z
