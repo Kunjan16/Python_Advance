@@ -22,3 +22,7 @@ print(df.iloc[2]) # prints the third row (index 2)
 
 print(df.loc['B', 'Y']) # prints -0.8480769834036315
 print(df.loc[['A', 'B'], ['W', 'Y']])
+
+print(df > 0) # returns a dataframe of boolean values where the condition is met
+booldf = df > 0
+print(df[booldf]) # prints the dataframe where the condition is met
